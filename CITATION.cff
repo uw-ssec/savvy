@@ -54,5 +54,6 @@ keywords:
   - best practices
   - scientific computing
   - containerization
+doi: 10.5281/zenodo.24544896
 license: BSD-3-Clause
 repository-code: "https://github.com/uw-ssec/savvy"

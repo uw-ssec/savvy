@@ -3,7 +3,7 @@
 [![UW SSEC Project](https://img.shields.io/endpoint?url=https://uwssec.org/badges/uw-ssec.json&label=Project)](https://escience.washington.edu/software-engineering/ssec/)
 [![Validate Plugins](https://github.com/uw-ssec/savvy/actions/workflows/validate-plugins.yml/badge.svg?branch=main)](https://github.com/uw-ssec/savvy/actions/workflows/validate-plugins.yml?query=branch%3Amain)
 [![Test CI scripts](https://github.com/uw-ssec/savvy/actions/workflows/test-ci-scripts.yml/badge.svg?branch=main)](https://github.com/uw-ssec/savvy/actions/workflows/test-ci-scripts.yml?query=branch%3Amain)
-[![DOI](https://zenodo.org/badge/1091290859.svg)](https://zenodo.org/badge/latestdoi/1091290859)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24544896.svg)](https://doi.org/10.5281/zenodo.24544896)
 [![License: BSD-3-Clause](https://img.shields.io/github/license/uw-ssec/savvy)](LICENSE)
 [![Pixi Badge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/prefix-dev/pixi/main/assets/badge/v0.json)](https://pixi.sh)
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/uw-ssec/savvy?quickstart=1)
@@ -45,7 +45,7 @@ The [skill catalog](docs/catalog.md) lists every plugin, skill, command, and age
 
 If you use savvy in your research, please cite it. The **Cite this repository** button in the repository sidebar gives APA and BibTeX, generated from [CITATION.cff](CITATION.cff).
 
-Each GitHub Release is archived on Zenodo with a DOI. The DOI badge at the top of this page links to the latest release's DOI once the first release is published.
+Each GitHub Release is archived on Zenodo with a DOI. To cite savvy as a whole, use the concept DOI [10.5281/zenodo.24544896](https://doi.org/10.5281/zenodo.24544896), which always resolves to the latest release. To cite a specific version, use that version's DOI from its Zenodo record.
 
 ## License
 

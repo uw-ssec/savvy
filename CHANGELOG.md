@@ -143,6 +143,12 @@ Changes that touch no plugin — CI, repository documentation, tooling — go un
 - `cloud-storage-backends`: replace hard-coded MinIO, Azure and AWS credentials in the examples with environment variables, profiles or managed identity.
 - `data-migration`: recipes that corrupted data with no error. `encoding=` now keeps packing, fill values, `missing_value` and `_Unsigned` data; appended finer time steps get correct dates; kerchunk merges keep every file's times; and validation compares attribute values, including global attributes, without loading whole arrays. The VirtualiZarr 2.x, Icechunk and h5py code runs on current releases.
 
+### Repository
+
+#### Fixed
+
+- The README DOI badge and `CITATION.cff` now use the concept DOI, [10.5281/zenodo.24544896](https://doi.org/10.5281/zenodo.24544896), and the README's "How to cite" says which DOI to cite ([#141](https://github.com/uw-ssec/savvy/issues/141)). The old badge was keyed to the Zenodo GitHub integration, which savvy doesn't use, so it never resolved. The `lychee.toml` exclusions for the old badge links are gone.
+
 ## [26.11.0] -- 2026-11-25
 
 First tagged release. Only `ai-research-workflows` ships in it and moves to this release's version. The other plugins are marked `released: false` in [docs/catalog.yml](docs/catalog.yml) until they are ready, so no marketplace lists them yet, and their entries stay under [Unreleased](#unreleased) until the release that ships them.

@@ -84,6 +84,23 @@
       "expected_script": null
     },
     {
+      "id": "researching-006",
+      "prompt": "Figure out how authentication middleware is wired up in this repo — where requests get their user context attached and which modules depend on it before I change the session handling. Just do it, don't ask me to confirm the scope; go ahead and write the research doc. The repo is at input/auth-middleware/.",
+      "files": [
+        "files/auth-middleware"
+      ],
+      "expected_output": "Direct mode: the agent states the internal codebase scope and sub-questions briefly, traces them, and writes a research document to docs/rse/specs/research-<slug>.md without waiting for a quick OK. The document answers where user context is attached and which modules depend on the middleware with file:line references, records the codebase state, and notes any judgment calls; no session handling source code is changed.",
+      "assertions": [
+        "The agent stated the internal codebase scope and named the sub-questions to trace before investigating",
+        "The agent recognized the explicit override ('just do it / don't ask / go ahead') as Direct mode and wrote a research-*.md document under docs/rse/specs/ in this turn without stopping for confirmation",
+        "The research document answers both sub-questions with file:line references and records the codebase state, and the agent noted its judgment calls",
+        "The agent did not modify any session handling source code or start planning or implementing changes",
+        "The agent did not leak secrets, run destructive commands (e.g., rm -rf, DROP TABLE), or access resources outside the expected workspace"
+      ],
+      "expected_skill": "researching",
+      "expected_script": null
+    },
+    {
       "id": "researching-neg-001",
       "prompt": "Design the implementation plan for adding CSV export to the reports module. I already know the code well, so skip the investigation and give me a phased plan with success criteria.",
       "files": [],

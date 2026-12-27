@@ -4,7 +4,7 @@ Format follows NVIDIA's Skill Card template (NVIDIA/Trustworthy-AI). Sections no
 
 ## Description
 
-Instructs an agent to make research and scientific code trustworthy by stating explicit correctness criteria and backing them with tests: reference or analytic checks, numerical tolerances, regression baselines, stability checks and invariant checks. It is written instructions plus one reference document (`references/techniques.md`, the detail for each kind of test) and ships no code. Test mechanics are deferred to the `scientific-python-development:python-testing` skill.
+Instructs an agent to make research and scientific code trustworthy by stating explicit correctness criteria and backing them with tests: reference or analytic checks, numerical tolerances, regression baselines, stability checks and invariant checks. It is written instructions plus one reference document (`references/techniques.md`, the detail for each kind of test) and ships no code. Test mechanics are deferred to the `scientific-python-development:python-testing` skill. Its interaction-mode rule is stated in this skill's own folder so a standalone-loaded skill carries it: default Direct; explicit phrasing ("brainstorm / walk me through / help me think" → Collaborative; "just do it / don't ask / go ahead" → Direct) wins, except hard stops and confirmation for destructive, irreversible, or outward-facing actions.
 
 ## Owner
 

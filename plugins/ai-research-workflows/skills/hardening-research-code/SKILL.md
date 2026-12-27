@@ -17,8 +17,14 @@ metadata:
 # Hardening Research Code
 
 Make research code trustworthy: state what "correct" means, test it, and show
-each test can fail. Default mode: Direct (protocol:
-`ai-research-workflows:using-research-workflows`). Not for provenance
+each test can fail.
+
+**Interaction mode.** Default **Direct**. Explicit phrasing wins: "brainstorm /
+walk me through / help me think" → Collaborative; "just do it / don't ask /
+go ahead" → Direct. Never overrides hard stops below or confirmation for
+destructive, irreversible, or outward-facing actions.
+
+Not for provenance
 (`ai-research-workflows:ensuring-reproducibility`), plan checks
 (`ai-research-workflows:validating-implementations`) or pytest mechanics
 (`scientific-python-development:python-testing`).

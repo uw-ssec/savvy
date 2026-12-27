@@ -71,9 +71,11 @@ non-trivial) → build (`implementing-plans`) → verify
 ## Interaction modes
 
 Each skill runs **Collaborative** (one question at a time, gate on approval) or
-**Direct** (act, narrate briefly, stop only when blocked); see
-`references/interaction-modes.md`. Destructive, irreversible or outward-facing
-actions always need confirmation.
+**Direct** (act, narrate briefly, stop only when blocked). Explicit phrasing
+wins: "brainstorm / walk me through / help me think" → Collaborative; "just
+do it / don't ask / go ahead" → Direct. Destructive, irreversible or
+outward-facing actions always need confirmation; see
+`references/interaction-modes.md`.
 
 ## References
 

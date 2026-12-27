@@ -4,7 +4,7 @@ Format follows NVIDIA's Skill Card template (NVIDIA/Trustworthy-AI). Sections no
 
 ## Description
 
-Instructs an agent to record the provenance of a result (environment and lockfile, or the exact installed versions when there is no lockfile, code commit, hardware, data versions or hashes, seeds, configuration, exact commands, result values) and to reproduce it in a clean environment before calling it reproducible. It is written instructions only and ships no code: `SKILL.md` is the entry point and `references/provenance-record.md` holds the full field list, tolerance format and record skeleton.
+Instructs an agent to record the provenance of a result (environment and lockfile, or the exact installed versions when there is no lockfile, code commit, hardware, data versions or hashes, seeds, configuration, exact commands, result values) and to reproduce it in a clean environment before calling it reproducible. It is written instructions only and ships no code: `SKILL.md` is the entry point and `references/provenance-record.md` holds the full field list, tolerance format and record skeleton. Its interaction-mode rule is stated in this skill's own folder so a standalone-loaded skill carries it: default Direct; explicit phrasing ("brainstorm / walk me through / help me think" → Collaborative; "just do it / don't ask / go ahead" → Direct) wins, except hard stops and confirmation for destructive, irreversible, or outward-facing actions.
 
 ## Owner
 

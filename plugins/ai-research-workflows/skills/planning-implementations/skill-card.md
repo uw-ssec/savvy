@@ -4,7 +4,7 @@ Format follows NVIDIA's Skill Card template (NVIDIA/Trustworthy-AI). Sections no
 
 ## Description
 
-Instructs an agent to produce a phased implementation plan grounded in the actual codebase, with `file:line` references, test-first tasks, split automated and manual success criteria, explicit scope boundaries and no open questions (each decision is recorded under Resolved Decisions). It is written instructions, a plan-writing reference (`references/plan-writing.md`) and a plan template (`assets/plan-template.md`), and ships no code.
+Instructs an agent to produce a phased implementation plan grounded in the actual codebase, with `file:line` references, test-first tasks, split automated and manual success criteria, explicit scope boundaries and no open questions (each decision is recorded under Resolved Decisions). It is written instructions, a plan-writing reference (`references/plan-writing.md`) and a plan template (`assets/plan-template.md`), and ships no code. Its interaction-mode rule is stated in this skill's own folder so a standalone-loaded skill carries it: default Collaborative; explicit phrasing ("brainstorm / walk me through / help me think" → Collaborative; "just do it / don't ask / go ahead" → Direct) wins, except hard stops and confirmation for destructive, irreversible, or outward-facing actions.
 
 ## Owner
 
@@ -56,7 +56,7 @@ Released with the `ai-research-workflows` plugin. The version is the release tag
 
 ## Ethics
 
-A plan records decisions that affect later work, so in Collaborative mode (the default lean) the skill asks that design options and trade-offs be shown to the user, and in Direct mode (used only when the user asks for it or can't be consulted) nothing is required to be shown before the plan is written, but the decisions the agent made are recorded in the plan's Resolved Decisions section. It also asks that scope boundaries ("What We're NOT Doing") be stated, rather than decided silently. For numerical research code, it points to `hardening-research-code` so that planned tests check against known results. Developers should confirm the skill fits their team's policies before adoption.
+A plan records decisions that affect later work, so in Collaborative mode (the default lean) the skill asks that design options and trade-offs be shown to the user, and in Direct mode (used only when the user asks for it — "just do it / don't ask / go ahead" — or can't be consulted) nothing is required to be shown before the plan is written, but the decisions the agent made are recorded in the plan's Resolved Decisions section. It also asks that scope boundaries ("What We're NOT Doing") be stated, rather than decided silently. For numerical research code, it points to `hardening-research-code` so that planned tests check against known results. Developers should confirm the skill fits their team's policies before adoption.
 
 ## Reference(s)
 

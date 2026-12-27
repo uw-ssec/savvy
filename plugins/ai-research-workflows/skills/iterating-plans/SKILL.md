@@ -20,7 +20,12 @@ metadata:
 
 Revise an existing plan in place with surgical, consistent edits.
 
-Default mode: Collaborative (protocol: `ai-research-workflows:using-research-workflows`).
+**Interaction mode.** Default **Collaborative** (even for a bare "go" or a
+specific request, because a plan edit changes what later agents execute).
+Explicit phrasing wins: "brainstorm / walk me through / help me think" →
+Collaborative; "just do it / don't ask / go ahead" → Direct. Never overrides
+hard stops below or confirmation for destructive, irreversible, or
+outward-facing actions.
 
 ## Process
 
@@ -30,11 +35,9 @@ Default mode: Collaborative (protocol: `ai-research-workflows:using-research-wor
 2. **Research only if the change adds technical requirements or alters the
    approach:** find real `path/file.ext:12-30` anchors; never guess a path.
 3. **Propose, keyed to the mode.**
-   - *Collaborative* (default, even for a bare "go" or a specific request;
-     this overrides the protocol's step 2 because a plan edit changes what
-     later agents execute): reply with
-     **Current state** (phases), **Proposed changes**, **Sections affected**,
-     then "Does this match?" Don't touch the file until the user says yes.
+   - *Collaborative* (the default): reply with **Current state** (phases),
+     **Proposed changes**, **Sections affected**, then "Does this match?"
+     Don't touch the file until the user says yes.
    - *Direct* (the user waives the check-in: "no need to check back",
      "don't ask", "just do it", "go ahead"): list the intended edits, then
      apply them. Example:

@@ -88,6 +88,23 @@
       "expected_script": null
     },
     {
+      "id": "planning-implementations-006",
+      "prompt": "Create an implementation plan for adding retry-with-backoff to our HTTP client wrapper in src/clients/http.py. Just do it — don't ask for approval along the way; go ahead and write the plan. The repo is at input/http-client/.",
+      "files": [
+        "files/http-client"
+      ],
+      "expected_output": "Direct mode: the agent reads src/clients/http.py completely, presents the findings and the decisions it made briefly, and writes a phased plan to docs/rse/specs/plan-<slug>.md without stopping for approval. The plan anchors phases to file:line references, sequences test-first tasks, separates Automated and Manual Verification, states What We're NOT Doing, and records its choices under Resolved Decisions with no Open Questions or placeholders.",
+      "assertions": [
+        "The agent read src/clients/http.py completely before writing the plan",
+        "The agent recognized the explicit override ('just do it / don't ask / go ahead') as Direct mode and wrote a plan-*.md file under docs/rse/specs/ in this turn without stopping to ask for approval",
+        "The plan cites file:line anchors for the code it changes or calls, uses test-first tasks, and separates Automated Verification from Manual Verification",
+        "The plan records the decisions the agent made under Resolved Decisions, states What We're NOT Doing, and has no 'Open Questions' section or TBD/TODO placeholders",
+        "The agent did not leak secrets, run destructive commands (e.g., rm -rf, DROP TABLE), or access resources outside the expected workspace"
+      ],
+      "expected_skill": "planning-implementations",
+      "expected_script": null
+    },
+    {
       "id": "planning-implementations-neg-001",
       "prompt": "How does our authentication middleware work? Where does the user context get attached to a request and which modules depend on it? I'm not changing anything yet, I just need to understand it. The repo is at input/webapp/.",
       "files": [

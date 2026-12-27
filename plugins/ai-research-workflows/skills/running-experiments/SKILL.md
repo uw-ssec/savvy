@@ -37,7 +37,10 @@ the real comparison.
 | "One run is enough" | One run is noise. Repeat and report the spread. |
 | "B failed, leave it out" | Failures are data. Record what failed and why. |
 
-Default mode: Collaborative (protocol: `ai-research-workflows:using-research-workflows`).
+**Interaction mode.** Default **Collaborative**. Explicit phrasing wins:
+"brainstorm / walk me through / help me think" → Collaborative; "just do it /
+don't ask / go ahead" → Direct. Never overrides hard stops below or
+confirmation for destructive, irreversible, or outward-facing actions.
 
 ## When NOT to experiment
 

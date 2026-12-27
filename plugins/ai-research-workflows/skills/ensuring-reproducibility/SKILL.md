@@ -21,7 +21,10 @@ metadata:
 Record enough provenance to re-obtain a result exactly, then prove the record
 works by reproducing it.
 
-Default mode: Direct (protocol: `ai-research-workflows:using-research-workflows`).
+**Interaction mode.** Default **Direct**. Explicit phrasing wins: "brainstorm /
+walk me through / help me think" → Collaborative; "just do it / don't ask /
+go ahead" → Direct. Never overrides hard stops below or confirmation for
+destructive, irreversible, or outward-facing actions.
 
 ## Purpose: when to use
 

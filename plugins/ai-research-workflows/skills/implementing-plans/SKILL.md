@@ -18,8 +18,12 @@ metadata:
 # Implementing Plans
 
 Build an approved plan one phase at a time, verifying each phase and pausing
-for the human before the next. Default mode: **Direct** (protocol:
-`ai-research-workflows:using-research-workflows`).
+for the human before the next.
+
+**Interaction mode.** Default **Direct**. Explicit phrasing wins: "brainstorm /
+walk me through / help me think" → Collaborative; "just do it / don't ask /
+go ahead" → Direct. Never overrides hard stops below or confirmation for
+destructive, irreversible, or outward-facing actions.
 
 **Not this skill:** no plan → `ai-research-workflows:planning-implementations`;
 plan needs changes → `ai-research-workflows:iterating-plans`; checking finished

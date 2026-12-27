@@ -14,6 +14,12 @@ Changes that touch no plugin — CI, repository documentation, tooling — go un
 
 ## [Unreleased]
 
+### ai-research-workflows
+
+#### Fixed
+
+- Each of the nine workflow skills now states its default interaction mode, the explicit mode override ("just do it / don't ask / go ahead" → Direct; "brainstorm / walk me through / help me think" → Collaborative) and the hard stops in its own `SKILL.md`, so a client loading one skill on its own follows the same rules. `iterating-plans` and `planning-implementations` keep Collaborative as their default for a specific request while honouring the explicit override; `using-research-workflows/references/interaction-modes.md` stays the shared reference and now says so. Skill cards and eval sets are updated, including Direct-mode cases that verify the written plan, research document and plan edit ([#313](https://github.com/uw-ssec/savvy/issues/313)).
+
 ### containerization
 
 #### Added

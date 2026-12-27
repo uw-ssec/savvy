@@ -4,7 +4,7 @@ Format follows NVIDIA's Skill Card template (NVIDIA/Trustworthy-AI). Sections no
 
 ## Description
 
-Instructs an agent to write a handoff document that carries the current working context (tasks, phase, critical files, learnings, research state, verification status, next steps) to a later session or person. It is a set of written instructions, one reference (`references/writing-guide.md`) and one template (`assets/handoff-template.md`); it ships no code.
+Instructs an agent to write a handoff document that carries the current working context (tasks, phase, critical files, learnings, research state, verification status, next steps) to a later session or person. It is a set of written instructions, one reference (`references/writing-guide.md`) and one template (`assets/handoff-template.md`); it ships no code. Its interaction-mode rule is stated in this skill's own folder so a standalone-loaded skill carries it: default Direct; explicit phrasing ("brainstorm / walk me through / help me think" → Collaborative; "just do it / don't ask / go ahead" → Direct) wins, except hard stops and confirmation for destructive, irreversible, or outward-facing actions.
 
 ## Owner
 

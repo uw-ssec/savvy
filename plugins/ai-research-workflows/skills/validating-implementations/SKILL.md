@@ -29,7 +29,10 @@ criterion. "Just confirm it's good" is a request to validate, not to
 rubber-stamp. If you cannot run commands or read files here, say so and give
 no verdict.
 
-Default mode: Direct (`ai-research-workflows:using-research-workflows`).
+**Interaction mode.** Default **Direct**. Explicit phrasing wins: "brainstorm /
+walk me through / help me think" → Collaborative; "just do it / don't ask /
+go ahead" → Direct. Never overrides hard stops below or confirmation for
+destructive, irreversible, or outward-facing actions.
 
 ## Quick reference
 

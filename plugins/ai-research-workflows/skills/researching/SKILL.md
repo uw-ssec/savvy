@@ -32,10 +32,12 @@ prior art (papers, tools), or both, in one research document.
 
 Default **Collaborative**: state the scope and research plan (or ask one
 focused scoping question) and get a quick OK before investigating; present
-findings before writing. Use **Direct** when the user gives a specific
-directive with enough context or won't be available: state scope and plan,
-proceed, write the document, noting judgment calls. See
-`ai-research-workflows:using-research-workflows`.
+findings before writing. Explicit phrasing wins: "brainstorm / walk me through
+/ help me think" → Collaborative; "just do it / don't ask / go ahead" →
+Direct. Use **Direct** for a specific directive with enough context, on that
+override, or when the user won't be available: state scope and plan, proceed,
+write the document, noting judgment calls. Never overrides hard stops below
+or confirmation for destructive, irreversible, or outward-facing actions.
 
 ## Quick reference
 

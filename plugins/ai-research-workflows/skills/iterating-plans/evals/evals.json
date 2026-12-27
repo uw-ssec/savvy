@@ -90,7 +90,7 @@
     },
     {
       "id": "iterating-plans-006",
-      "prompt": "Cut the scheduled monthly run (Phase 3) from docs/rse/specs/plan-report-export.md; we'll trigger exports by hand for now. I've already agreed this with the team, so there's no need to check back with me. The repo is at input/report-export/.",
+      "prompt": "Cut the scheduled monthly run (Phase 3) from docs/rse/specs/plan-report-export.md; we'll trigger exports by hand for now. I've already agreed this with the team, so there's no need to check back with me — just do it. The repo is at input/report-export/.",
       "files": [
         "files/report-export"
       ],

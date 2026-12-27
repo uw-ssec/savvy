@@ -4,7 +4,7 @@ Format follows NVIDIA's Skill Card template (NVIDIA/Trustworthy-AI). Sections no
 
 ## Description
 
-Instructs an agent to execute an approved phased implementation plan (`docs/rse/specs/plan-*.md`): review the plan critically, confirm the working branch (creating a local feature branch rather than writing code on `main` or `master`), implement one phase at a time, commit only where the plan's tasks say to, run the plan's automated checks, pause for human manual verification, and write an implementation summary. It is written instructions plus templates and ships no code.
+Instructs an agent to execute an approved phased implementation plan (`docs/rse/specs/plan-*.md`): review the plan critically, confirm the working branch (creating a local feature branch rather than writing code on `main` or `master`), implement one phase at a time, commit only where the plan's tasks say to, run the plan's automated checks, pause for human manual verification, and write an implementation summary. It is written instructions plus templates and ships no code. Its interaction-mode rule is stated in this skill's own folder so a standalone-loaded skill carries it: default Direct; explicit phrasing ("brainstorm / walk me through / help me think" → Collaborative; "just do it / don't ask / go ahead" → Direct) wins, except hard stops and confirmation for destructive, irreversible, or outward-facing actions.
 
 ## Owner
 

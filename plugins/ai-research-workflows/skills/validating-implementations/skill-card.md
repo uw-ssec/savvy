@@ -4,7 +4,7 @@ Format follows NVIDIA's Skill Card template (NVIDIA/Trustworthy-AI). Sections no
 
 ## Description
 
-Instructs an agent to check a completed implementation against every success criterion in its plan: read the plan, inspect the code, re-run each automated verification command itself, investigate each failure to a root cause, list manual checks for a human, and write a validation report without changing the code under review. It is written instructions plus two references (process detail and report templates) and ships no code.
+Instructs an agent to check a completed implementation against every success criterion in its plan: read the plan, inspect the code, re-run each automated verification command itself, investigate each failure to a root cause, list manual checks for a human, and write a validation report without changing the code under review. It is written instructions plus two references (process detail and report templates) and ships no code. Its interaction-mode rule is stated in this skill's own folder so a standalone-loaded skill carries it: default Direct; explicit phrasing ("brainstorm / walk me through / help me think" → Collaborative; "just do it / don't ask / go ahead" → Direct) wins, except hard stops and confirmation for destructive, irreversible, or outward-facing actions.
 
 ## Owner
 

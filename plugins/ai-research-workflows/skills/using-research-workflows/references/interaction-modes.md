@@ -28,8 +28,9 @@ reverse. The execution feel.
 
 ## Selecting a mode (every skill applies this)
 
-1. Explicit override wins: "brainstorm / walk me through / help me think" →
-   Collaborative; "just do it / don't ask / go ahead" → Direct.
+1. Explicit override wins for every skill, including the two exceptions
+   below: "brainstorm / walk me through / help me think" → Collaborative;
+   "just do it / don't ask / go ahead" → Direct.
 2. Else infer from phrasing + context: vague/exploratory, or required inputs
    missing → Collaborative; specific directive with enough context → Direct.
    Exception: `planning-implementations` and `iterating-plans` skip this step
@@ -38,6 +39,10 @@ reverse. The execution feel.
 3. Else use the skill's stated default lean.
 4. Hard stops, independent of mode: destructive, irreversible, or outward-facing
    actions always get a confirmation. "Just do it" never suppresses this.
+
+Every workflow skill states its default, the explicit override and the hard
+stops in its own folder, so a skill loaded on its own carries the same rules;
+this file is the shared reference.
 
 ## Default leans by skill
 

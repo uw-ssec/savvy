@@ -20,7 +20,10 @@ metadata:
 
 Produce a handoff document that transfers full working context to the next session with no information loss.
 
-Default mode: Direct (protocol: `ai-research-workflows:using-research-workflows`).
+**Interaction mode.** Default **Direct**. Explicit phrasing wins: "brainstorm /
+walk me through / help me think" → Collaborative; "just do it / don't ask /
+go ahead" → Direct. Never overrides hard stops below or confirmation for
+destructive, irreversible, or outward-facing actions.
 
 ## Process
 

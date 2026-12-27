@@ -4,7 +4,7 @@ Format follows NVIDIA's Skill Card template (NVIDIA/Trustworthy-AI). Sections no
 
 ## Description
 
-Instructs an agent to compare two or three architecturally distinct approaches by building and running prototype code for each, measuring them under the same conditions, and recommending one based on the evidence. It is written instructions (a short `SKILL.md` that points to two reference files) plus an experiment template, and ships no code.
+Instructs an agent to compare two or three architecturally distinct approaches by building and running prototype code for each, measuring them under the same conditions, and recommending one based on the evidence. It is written instructions (a short `SKILL.md` that points to two reference files) plus an experiment template, and ships no code. Its interaction-mode rule is stated in this skill's own folder so a standalone-loaded skill carries it: default Collaborative; explicit phrasing ("brainstorm / walk me through / help me think" → Collaborative; "just do it / don't ask / go ahead" → Direct) wins, except hard stops and confirmation for destructive, irreversible, or outward-facing actions.
 
 ## Owner
 
